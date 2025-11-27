@@ -1,0 +1,381 @@
+{
+    "doctor_name": "Dr. Adeline Boatin",
+    "rating": "5.0",
+    "age": "Age 44",
+    "specialty": "Obstetrics & Gynecology*",
+    "years_experience": "16 years of experience",
+    "procedures_and_conditions": [
+        {
+            "condition_procedure": "Obstetric Ultrasound",
+            "treatment_frequency": "Normal Frequency"
+        },
+        {
+            "condition_procedure": "Hysterosalpingo Sonography",
+            "treatment_frequency": "Normal Frequency"
+        },
+        {
+            "condition_procedure": "Endometriosis",
+            "treatment_frequency": "Normal Frequency"
+        },
+        {
+            "condition_procedure": "Abnormal Uterine Bleeding",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Acute Vaginitis",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "All Headaches (incl. Migraine)",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Anogenital Pruritis",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Atrophic Vaginitis",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Breast Cancer",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Breast Lump",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Cervical Cancer",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Cervical Polyps",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Cervix Carcinoma",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Chronic Pelvic Pain",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Coagulation Defects in Pregnancy and Postpartum",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Ectopic Pregnancy",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Excessive Menstrual Bleeding",
+            "treatment_frequency": "Normal Frequency"
+        },
+        {
+            "condition_procedure": "Fallopian Tube Disorders",
+            "treatment_frequency": "Normal Frequency"
+        },
+        {
+            "condition_procedure": "Female Infertility",
+            "treatment_frequency": "Normal Frequency"
+        },
+        {
+            "condition_procedure": "Female Infertility due to Tubal Disorder",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Gestational Diabetes",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "High Risk Pregnancy",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "HPV (Human Papillomavirus)",
+            "treatment_frequency": "Normal Frequency"
+        },
+        {
+            "condition_procedure": "Hypertension",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Intrauterine Growth Restriction",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Maternal Anemia",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Menopausal and Postmenopausal Disorders",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Menstrual Disorders",
+            "treatment_frequency": "Normal Frequency"
+        },
+        {
+            "condition_procedure": "Miscarriages",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Noninflammatory Cervical Disorders",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Obesity",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Osteoporosis",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Ovarian Cancer",
+            "treatment_frequency": "Normal Frequency"
+        },
+        {
+            "condition_procedure": "Ovarian Cysts",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Pap Smear Abnormalities",
+            "treatment_frequency": "Normal Frequency"
+        },
+        {
+            "condition_procedure": "Pelvic Abscess",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Perimenopause",
+            "treatment_frequency": "Normal Frequency"
+        },
+        {
+            "condition_procedure": "Postpartum Depression",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Pregestational Diabetes Mellitus",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Urinary Tract Infection (UTI)",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Uterine Cancer",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Uterine Carcinoma",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Uterine Fibroids",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Uterine Prolapse",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Vaginal and Pelvic Prolapse",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Vaginal Prolapse",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Vaginitis or Vaginosis",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Vulvar Cancer",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Vulvovaginal Rhabdomyosarcoma",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Arterial Blood Gas Test (ABG)",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Bacteriuria Screening",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Birth Control",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Breast Cancer Screening",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "C-Section",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Chlamydia Infection Screening",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Colposcopy",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Dipstick Urinalysis",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Fetal Cardiac Monitoring",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Fetal Cardiac Screening",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Fetal Ultrasound",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "First Trimester Screening",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Genetic Screening for Breast Cancer",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Gonorrhea Screening",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Gynecologic Cancer Screening",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Hepatitis B Virus Screening",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Herpes Simplex Screening",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "HIV Screening",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Human Papillomavirus DNA Testing",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Hysterectomy",
+            "treatment_frequency": "Normal Frequency"
+        },
+        {
+            "condition_procedure": "Hysteroscopy",
+            "treatment_frequency": "Normal Frequency"
+        },
+        {
+            "condition_procedure": "Infertility Evaluation",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Intrauterine Device (IUD) Placement",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Laparoscopic Hysterectomy",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Laparoscopic Oophorectomy",
+            "treatment_frequency": "Normal Frequency"
+        },
+        {
+            "condition_procedure": "Mammography",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Menopause Evaluation and Treatment",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Myomectomy",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Newborn Metabolic Screening",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Nuchal Translucency Screening",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Oophorectomy",
+            "treatment_frequency": "Normal Frequency"
+        },
+        {
+            "condition_procedure": "Open Hysterectomy",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Ovarian Cancer Screening",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Phenylketonuria Screening",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Pregnancy Non-Stress Test",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Pregnancy Test",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Rh Incompatibility Screening",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Sexually Transmitted Infections Screening",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "STD Screening",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Syphilis Screening",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Trichomoniasis Screening",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Tubal Ligation",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Urine Pregnancy Test",
+            "treatment_frequency": "May Perform"
+        },
+        {
+            "condition_procedure": "Vaginosis Screening",
+            "treatment_frequency": "May Perform"
+        }
+    ]
+}

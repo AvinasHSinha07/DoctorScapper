@@ -1,0 +1,406 @@
+[
+    {
+        "doctor_name": "Alison Conway Fitzgerald",
+        "status": "Failed",
+        "details": {},
+        "doctor_number": "17"
+    },
+    {
+        "doctor_name": "Amy R Stagg",
+        "status": "Success",
+        "details": {
+            "rating": "5.0",
+            "conditions": [
+                {
+                    "condition": "Genital Warts",
+                    "frequency": "Normal Frequency"
+                },
+                {
+                    "condition": "Uterine Cancer",
+                    "frequency": "Normal Frequency"
+                },
+                {
+                    "condition": "Excessive Menstrual Bleeding",
+                    "frequency": "Normal Frequency"
+                },
+                {
+                    "condition": "Abnormal Uterine Bleeding",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Acute Vaginitis",
+                    "frequency": "Normal Frequency"
+                },
+                {
+                    "condition": "Adenomyosis",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "All Headaches (incl. Migraine)",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Amenorrhea",
+                    "frequency": "Normal Frequency"
+                },
+                {
+                    "condition": "Asymptomatic Post-Menopausal Status",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Atrophic Vaginitis",
+                    "frequency": "Normal Frequency"
+                },
+                {
+                    "condition": "Blood Disorders in Pregnancy",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Breech Position",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Cervical Polyps",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Chlamydia Infections",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Chronic Pelvic Pain",
+                    "frequency": "Normal Frequency"
+                },
+                {
+                    "condition": "Coagulation Defects in Pregnancy and Postpartum",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Dysmenorrhea",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Ectopic Pregnancy",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Encounters for Normal Pregnancies",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Endometriosis",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Fallopian Tube Disorders",
+                    "frequency": "Normal Frequency"
+                },
+                {
+                    "condition": "Female Infertility",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Gestational Diabetes",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "High Risk Pregnancy",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "HPV (Human Papillomavirus)",
+                    "frequency": "Normal Frequency"
+                },
+                {
+                    "condition": "Hypertension",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Hypertension Complicating Pregnancy, Childbirth and Postpartum",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Intrauterine Growth Restriction",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Mastodynia",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Maternal Anemia",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Menopausal and Postmenopausal Disorders",
+                    "frequency": "Normal Frequency"
+                },
+                {
+                    "condition": "Menstrual Disorders",
+                    "frequency": "Normal Frequency"
+                },
+                {
+                    "condition": "Noninflammatory Cervical Disorders",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Obesity",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Osteopenia",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Ovarian Cysts",
+                    "frequency": "Normal Frequency"
+                },
+                {
+                    "condition": "Pap Smear Abnormalities",
+                    "frequency": "Normal Frequency"
+                },
+                {
+                    "condition": "Perimenopause",
+                    "frequency": "Normal Frequency"
+                },
+                {
+                    "condition": "Polycystic Ovarian Syndrome",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Postpartum Depression",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Preeclampsia",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Pregestational Diabetes Mellitus",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Sexually Transmitted Diseases (STDs)",
+                    "frequency": "Normal Frequency"
+                },
+                {
+                    "condition": "Sickle Cell Disease",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Symptomatic Menopause",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Toxic Shock Syndrome",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Urinary Tract Infection (UTI)",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Uterine Fibroids",
+                    "frequency": "Normal Frequency"
+                },
+                {
+                    "condition": "Uterine Prolapse",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Vaginal and Pelvic Prolapse",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Vaginal Prolapse",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Vaginal Yeast Infection",
+                    "frequency": "Normal Frequency"
+                },
+                {
+                    "condition": "Vaginitis or Vaginosis",
+                    "frequency": "Normal Frequency"
+                },
+                {
+                    "condition": "Yeast Infections",
+                    "frequency": "Normal Frequency"
+                },
+                {
+                    "condition": "Bacteriuria Screening",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Birth Control",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Breast Cancer Screening",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "C-Section",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Chlamydia Infection Screening",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Colposcopy",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Dipstick Urinalysis",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Fetal Cardiac Monitoring",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Fetal Cardiac Screening",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Fetal Ultrasound",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "First Trimester Screening",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Genetic Screening for Breast Cancer",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Gonorrhea Screening",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Gynecologic Cancer Screening",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Hepatitis B Virus Screening",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Herpes Simplex Screening",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "HIV Screening",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Human Papillomavirus DNA Testing",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Hysterectomy",
+                    "frequency": "Normal Frequency"
+                },
+                {
+                    "condition": "Hysterosalpingo Sonography",
+                    "frequency": "Normal Frequency"
+                },
+                {
+                    "condition": "Hysteroscopy",
+                    "frequency": "Normal Frequency"
+                },
+                {
+                    "condition": "Infertility Evaluation",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Intrauterine Device (IUD) Placement",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Mammography",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Menopause Evaluation and Treatment",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Newborn Metabolic Screening",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Nuchal Translucency Screening",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Obstetric Ultrasound",
+                    "frequency": "Normal Frequency"
+                },
+                {
+                    "condition": "Ovarian Cancer Screening",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Pap Smear",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Phenylketonuria Screening",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Pregnancy Non-Stress Test",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Pregnancy Test",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Rh Incompatibility Screening",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Sexually Transmitted Infections Screening",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "STD Screening",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Syphilis Screening",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Trichomoniasis Screening",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Urine Pregnancy Test",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Vaginal Birth After Cesarean Delivery (VBAC)",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Vaginal Delivery and VBAC",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Vaginosis Screening",
+                    "frequency": "May Perform"
+                },
+                {
+                    "condition": "Wound Repair",
+                    "frequency": "Normal Frequency"
+                }
+            ]
+        },
+        "doctor_number": "24"
+    }
+]
